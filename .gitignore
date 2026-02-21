@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main(){
+    int_idade, matricula;
+    float altura;
+    char Nome[50];
+
+    printf("digite sua idade: \n");
+    sacnf("%d", &idade);
+
+    print(" Digite sua altura: \n");
+    sacanf("%f", &altura);
+    
+    printf("Digite seu nome: \n");
+    printf("%s", &nome);
+
+    printf("Digite sua matricula \n");
+    sacnf("&d", &matricula);
+
+    printf("Nome do aluno: %s - Matricula: %d, nome, matricula");
+    printf("Idade: %d - Altura: &f", Idade, altura);
+
+    
+ 
+}
